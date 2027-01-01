@@ -607,7 +607,7 @@ window.chessHelperIntervals = {
     }
 
     function botBoard() {
-        return KnightStudy.studyMode(window.location.pathname, false) === 'bot';
+        return KnightStudy.autoplayBoard(window.location.pathname);
     }
 
     async function tick() {

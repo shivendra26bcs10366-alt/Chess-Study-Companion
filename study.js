@@ -126,4 +126,5 @@
     }
 
     scope.KnightStudy = { annotatedPGN, fromPGN, advance, contiguous, fromMoveList, grade, format, studyMode };
+    scope.KnightStudy.autoplayBoard = path => studyMode(path, false) === 'bot' || /^\/(?:[a-z]{2}\/)?(?:game\/(?:\d+|live|daily)|play\/online)(?:\/|$)/.test(path);
 })(globalThis);

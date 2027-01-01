@@ -1,12 +1,12 @@
 {
     "manifest_version": 3,
-    "name": "Knight — Chess Assistant",
+    "name": "Chess Study Companion",
     "version": "1.3.0",
     "description": "Local Stockfish analysis, PGN game review and move suggestions for Chess.com.",
     "icons": {
-        "16":  "assets/Knight.png",
-        "48":  "assets/Knight.png",
-        "128": "assets/Knight.png"
+        "16":  "assets/companion.png",
+        "48":  "assets/companion.png",
+        "128": "assets/companion.png"
     },
     "web_accessible_resources": [
         {

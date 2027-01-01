@@ -12,7 +12,7 @@ let matchHistory = [];
 
 const TRANSLATIONS = {
     ru: {
-        title: "Knight",
+        title: "Chess Study Companion",
         subtitle: "Шахматный Ассистент",
         setup_lang: "Выберите язык / Choose language",
         setup_telemetry: "Помочь развитию проекта?",
@@ -72,7 +72,7 @@ const TRANSLATIONS = {
         auto_new_game: "Авто новая игра"
     },
     en: {
-        title: "Knight",
+        title: "Chess Study Companion",
         subtitle: "Chess Assistant",
         setup_lang: "Choose language",
         setup_telemetry: "Help improve the project?",
@@ -439,7 +439,7 @@ function svgKnight() {
 }
 
 function knightLogoUrl() {
-    return chrome.runtime.getURL('assets/Knight.png');
+    return chrome.runtime.getURL('assets/companion.png');
 }
 
 function setupHTML() {
@@ -551,7 +551,7 @@ function panelHTML() {
     </div>
 
     <div id="ch-avatar-section">
-        <img src="${knightLogoUrl()}" id="ch-avatar-logo" alt="Knight" draggable="false" />
+        <img src="${knightLogoUrl()}" id="ch-avatar-logo" alt="Chess Study Companion" draggable="false" />
     </div>
 
     <div id="ch-normal-controls">
@@ -1019,9 +1019,9 @@ function bindEvents() {
     });
     autoplay.addEventListener('change', () => {
         KnightHints.reset();
-        if (autoplay.checked && KnightStudy.studyMode(location.pathname) !== 'bot') {
+        if (autoplay.checked && !KnightStudy.autoplayBoard(location.pathname)) {
             autoplay.checked = false;
-            showNotification(appConfig.lang === 'ru' ? 'Автоигра доступна только с ботом' : 'Autoplay is for computer games only');
+            showNotification(appConfig.lang === 'ru' ? 'Автоигра доступна только на страницах игры' : 'Autoplay is available only on game pages');
             return;
         }
         window.chessHelper.autoPlay = autoplay.checked;

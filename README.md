@@ -1,4 +1,6 @@
-# Knight Chess Helper
+# Chess Study Companion
+
+A renamed fork of Knight Chess Helper by physicalaff: https://github.com/physicalaff/Knight-Chess-Helper. The original MIT license and copyright notice are retained in LICENSE. Upstream documentation and links below may not reflect this fork; autoplay also recognizes additional game paths.
 
 **Review a finished game, find a turning point and try the better line.** Knight is a Chromium extension for Chess.com with Stockfish 19 Lite running locally in a Web Worker. The panel is available in English and Russian.
 
@@ -6,7 +8,10 @@
 
 [Install](#installation) · [Try a game](#try-a-game) · [Русская инструкция](#по-русски) · [User guide](docs/USER_GUIDE.md) · [Report a bug](https://github.com/physicalaff/Knight-Chess-Helper/issues)
 
-<img width="1200" height="642" alt="image" src="https://github.com/user-attachments/assets/a3f6d875-3eef-4a68-9911-00b31c2fc135" />
+<p align="center">
+  <img src="docs/screenshots/review-1.3.png" width="54%" alt="Knight shows the position after 3…Nf6, the evaluation graph and a better defence">
+  <img src="docs/screenshots/hints-1.3.png" width="39%" alt="Auto hints enabled with the three-move option">
+</p>
 
 ## Installation
 
@@ -26,11 +31,6 @@ Knight now sends `UCI_LimitStrength` and `UCI_Elo` to Stockfish 19 Lite. Limited
 Hints follow the selected Elo by default. **Hints without the Elo limit** uses an unrestricted depth-10 search for suggestions. Moves executed against bots still use the chosen level. Game review always releases the Elo cap and follows its own depth selector.
 
 ## Try a game
-
-<p align="center">
-  <img src="docs/screenshots/review-1.3.png" width="54%" alt="Knight shows the position after 3…Nf6, the evaluation graph and a better defence">
-  <img src="docs/screenshots/hints-1.3.png" width="39%" alt="Auto hints enabled with the three-move option">
-</p>
 
 Open the bar chart in the left rail. For a finished game, select **Review game** to read the available history. For a reproducible example, select **+ PGN**, paste this game and start the review.
 
