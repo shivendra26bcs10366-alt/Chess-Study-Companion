@@ -450,7 +450,7 @@ function setupHTML() {
 <div class="setup-container active" id="setup-step-1">
     <div class="setup-header">
         <span class="setup-logo">${svgKnight()}</span>
-        <h3>Knight Chess Helper</h3>
+        <h3>Chess Study Companion</h3>
     </div>
     <p class="setup-title">${TRANSLATIONS.en.setup_lang} / ${TRANSLATIONS.ru.setup_lang}</p>
     <div class="setup-options">
@@ -704,9 +704,9 @@ function panelHTML() {
     </div>
 
     <div id="ch-footer">
-        <a href="https://github.com/physicalaff/Knight-Chess-Helper" target="_blank" id="ch-github-link">
+        <a href="https://github.com/shivendra26bcs10366-alt/Chess-Study-Companion" target="_blank" id="ch-github-link">
             <img src="${githubIconUrl}" id="ch-github-icon" />
-            <span>physicalaff/Knight-Chess-Helper</span>
+            <span>shivendra26bcs10366-alt/Chess-Study-Companion</span>
         </a>
     </div>
     </div>

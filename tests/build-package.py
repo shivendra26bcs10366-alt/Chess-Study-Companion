@@ -7,7 +7,7 @@ import zipfile
 
 root = Path(__file__).resolve().parents[1]
 version = json.loads((root / 'manifest.json').read_text(encoding='utf-8'))['version']
-output = root.parent / 'release-assets' / f'Knight-Chess-Helper-{version}.zip'
+output = root.parent / 'release-assets' / f'Chess-Study-Companion-{version}.zip'
 output.parent.mkdir(exist_ok=True)
 listed = subprocess.check_output(
     ['git', 'ls-files', '-co', '--exclude-standard', '-z'], cwd=root
@@ -19,13 +19,13 @@ assert not any(name == 'native-engines.js' for name in files)
 with zipfile.ZipFile(output, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
     for name in files:
         # Fixed UTC metadata avoids exposing filesystem times or local timezone.
-        entry = zipfile.ZipInfo(f'Knight-Chess-Helper/{name}', date_time=(2026, 1, 1, 0, 0, 0))
+        entry = zipfile.ZipInfo(f'Chess-Study-Companion/{name}', date_time=(2026, 1, 1, 0, 0, 0))
         entry.compress_type = zipfile.ZIP_DEFLATED
         entry.external_attr = 0o100644 << 16
         archive.writestr(entry, (root / name).read_bytes())
 with zipfile.ZipFile(output) as archive:
     assert archive.testzip() is None
-    manifest = json.loads(archive.read('Knight-Chess-Helper/manifest.json'))
+    manifest = json.loads(archive.read('Chess-Study-Companion/manifest.json'))
     assert manifest['version'] == version
     assert 'nativeMessaging' not in manifest['permissions']
 digest = hashlib.sha256(output.read_bytes()).hexdigest()
