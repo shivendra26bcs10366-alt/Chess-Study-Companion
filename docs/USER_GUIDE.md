@@ -7,7 +7,7 @@
 *Everything you need to install, understand and get the most out of Chess Study Companion.*
 
 </div>
-> Adapted from Knight Chess Helper. Some names, screenshots, and details below may still reflect the upstream project.
+> This guide was adapted from the upstream project. Some names, screenshots, and details below may still reflect the upstream project.
 
 
 ---
