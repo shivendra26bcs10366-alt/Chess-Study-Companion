@@ -1,4 +1,4 @@
-/* Shared by extension pages, the service worker, and Node tests. */
+/* Chess Study Companion analysis utilities shared by extension pages, the service worker, and Node tests. */
 (function (scope) {
     'use strict';
     const MOVE = /^[a-h][1-8][a-h][1-8][qrbn]?$/;
