@@ -34,7 +34,7 @@ window.runKnightUiChecks = async () => {
             };
             bounds(); noOverflow();
             const avatar = d.getElementById('ch-avatar-logo');
-            assert(avatar && avatar.getAttribute('src').endsWith('/assets/Knight.png'), 'Avatar is not the Knight logo');
+            assert(avatar && avatar.getAttribute('src').endsWith('/assets/companion.png'), 'Avatar is not the Knight logo');
             await avatar.decode();
             const trackElement = d.getElementById('ch-eval-bar-track');
             const track = trackElement.getBoundingClientRect();

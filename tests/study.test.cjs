@@ -66,3 +66,5 @@ test('annotated PGN preserves move order, terminal result and readable comments 
     assert.deepEqual(S.fromPGN(text),f);
     assert.deepEqual(S.fromPGN(S.annotatedPGN(moves.slice(1))),f.slice(1));
 });
+test('autoplay board paths', () => { for (const path of ['/play/computer', '/game/live/123', '/game/daily/999', '/play/online', '/fr/game/live/1']) assert.equal(S.autoplayBoard(path), true); for (const path of ['/analysis', '/game/review', '/play', '/puzzles']) assert.equal(S.autoplayBoard(path), false); });
+test('numeric game paths', () => { assert.equal(S.autoplayBoard('/game/123456353536'), true); assert.equal(S.autoplayBoard('/fr/game/123'), true); assert.equal(S.autoplayBoard('/game/not-a-game'), false); assert.equal(S.autoplayBoard('/123'), false); });
