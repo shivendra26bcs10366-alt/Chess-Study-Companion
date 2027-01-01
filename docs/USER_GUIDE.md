@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="../assets/Knight.png" width="90" alt="Knight">
+<img src="../assets/companion.png" width="90" alt="Chess Study Companion">
 
-# 📘 Knight Chess Helper — User Guide
+# 📘 Chess Study Companion — User Guide
 
-*Everything you need to install, understand and get the most out of Knight.*
+*Everything you need to install, understand and get the most out of Chess Study Companion.*
 
 </div>
+> Adapted from Knight Chess Helper. Some names, screenshots, and details below may still reflect the upstream project.
+
 
 ---
 
@@ -28,7 +30,7 @@
 
 ## 🚀 Overview
 
-Knight is a local-first analysis assistant that injects a clean, draggable dashboard into Chess.com. It uses a **local Stockfish WebAssembly engine**, so every evaluation happens on your own machine and keeps working offline on an already loaded board. Two optional features make network requests: the online opening-name lookup and anonymous telemetry. See [Is my data sent anywhere?](#-faq) in the FAQ.
+Chess Study Companion is a local-first analysis assistant that injects a clean, draggable dashboard into Chess.com. It uses a **local Stockfish WebAssembly engine**, so every evaluation happens on your own machine — fast, private and offline-capable.
 
 Use it to **study positions, review your games, prepare openings and train** against adjustable engine strength.
 
@@ -53,7 +55,7 @@ Use it to **study positions, review your games, prepare openings and train** aga
 
 ## 🖥️ The Dashboard
 
-Knight injects a floating, draggable panel with a redesigned, **icon-rail** layout:
+Chess Study Companion injects a floating, draggable panel with a redesigned, **icon-rail** layout:
 
 - **Left rail** — switch between modes (Game, Rage, Analysis, Developer) and open Settings.
 - **Status pills** — show your colour and the current game phase (Opening · Middlegame · Endgame).
@@ -81,11 +83,11 @@ Turn on **Auto hints** from the game tab to see arrows after each move on a stud
 
 In **Analysis**, use **+ PGN** for a complete move record or leave the field empty to use detected history. Choose a search depth and click **Review game**. Select a point on the chart, step with the arrow keys or click **Next mistake**. Use **Better** to compare a line and **Played** to return to the game. Click individual moves in the suggested line to see each position. The review board is independent of the site board.
 
-![Knight game review](screenshots/review-1.3.png)
+![Chess Study Companion game review](screenshots/review-1.3.png)
 
-Knight grades the moves actually played and shows accuracy and an approximate performance Elo for each side. A dash means there were too few positions to estimate Elo. This estimate only describes that game and is separate from the account rating and the engine strength setting.
+Chess Study Companion grades the moves actually played and shows accuracy and an approximate performance Elo for each side. A dash means there were too few positions to estimate Elo. This estimate only describes that game and is separate from the account rating and the engine strength setting.
 
-**Match History** shows results Knight can verify from the game-over message. Each game is counted once while its ID is retained, and missing account ratings are shown as a dash. Older, unverified history is kept on disk but excluded from the new history and counters.
+**Match History** shows results Chess Study Companion can verify from the game-over message. Each game is counted once while its ID is retained, and missing account ratings are shown as a dash. Older, unverified history is kept on disk but excluded from the new history and counters.
 
 [↑ Back to contents](#-contents)
 
@@ -192,10 +194,7 @@ The **Knight Chess Helper** card should appear — make sure its toggle is **ON*
 ## 💬 FAQ
 
 **Is my data sent anywhere?**
-Stockfish evaluation and PGN review run locally, and preferences, counters and recent history stay in your browser's storage. Two optional features make network requests:
-
-- **Online opening lookup.** When the **Opening name via Lichess (sends FEN)** option is on, Knight sends the current board position as a FEN string to the Lichess Opening Explorer to get the opening name. It only does this in the opening phase. The option is off by default.
-- **Anonymous telemetry.** When you opt in (on first run or with the **Anonymous Telemetry** switch in Settings), Knight sends a randomly generated client ID to a Google Apps Script endpoint, at most once per day. The request contains only that ID, not your moves, positions or games.
+PGN review and evaluation run locally. Online opening lookups can send the position to Lichess. Optional telemetry sends a random client ID to a Google Apps Script endpoint.
 
 **Does it work offline?**
 The engine works without a network connection on an already loaded board. Loading Chess.com and looking up openings online require a connection.
