@@ -109,7 +109,7 @@ In a review, filter by colour or grade to step through the selected moves. The e
 
 ## 🎨 Themes
 
-Knight ships with a polished **theme switcher** in the Settings tab:
+Chess Study Companion ships with a polished **theme switcher** in the Settings tab:
 
 - 🌙 **Dark** — the default near-black, indigo-accented interface.
 - ☀️ **Light** — a clean, bright variant for daytime use.
@@ -122,54 +122,9 @@ Rage mode keeps its higher-strength controls and red accents. The interface has 
 
 ## 🛠️ Installation
 
-Knight runs locally and is loaded as an **unpacked extension**.
+Chess Study Companion runs locally and is loaded as an **unpacked extension**.
 
-### Step 1 — Download the release
-Go to the [Releases](https://github.com/physicalaff/Knight-Chess-Helper/releases) page and download the latest `Knight-Chess-Helper-vX.X.X.zip` from the **Assets** section.
-
-![Download release](screenshots/Screenshot_1.png)
-
-### Step 2 — Extract the archive
-Extract the ZIP into a dedicated folder (e.g. `Knight-Chess`).
-
-![Extract archive](screenshots/Screenshot_2.png)
-
-### Step 3 — Open the Chrome menu
-In Chrome, click the **⋮** menu in the top-right corner.
-
-![Open Chrome menu](screenshots/Screenshot_3.png)
-
-### Step 4 — Go to Extensions
-Hover over **Extensions** to open the submenu.
-
-![Extensions](screenshots/Screenshot_4.png)
-
-### Step 5 — Manage Extensions
-Click **Manage Extensions** to open `chrome://extensions/`.
-
-![Manage Extensions](screenshots/Screenshot_5.png)
-
-### Step 6 — Enable Developer Mode
-Toggle **Developer mode** **ON** (top-right of the Extensions page).
-
-![Developer Mode](screenshots/Screenshot_6.png)
-
-### Step 7 — Load unpacked
-Click **Load unpacked** (top-left).
-
-![Load Unpacked](screenshots/Screenshot_7.png)
-
-### Step 8 — Select the folder
-Pick the **Knight-Chess** folder you extracted in Step 2.
-
-![Select folder](screenshots/Screenshot_8.png)
-
-### Step 9 — Verify it's active
-The **Knight Chess Helper** card should appear — make sure its toggle is **ON**.
-
-![Active](screenshots/Screenshot_9.png)
-
-✅ You're ready! Open [Chess.com](https://www.chess.com/) and click the floating Knight icon to open the dashboard.
+On the repository page, choose **Code → Download ZIP** and extract the archive. In a Chromium browser, open `chrome://extensions/` and enable **Developer mode**. Choose **Load unpacked** and select the extracted project folder containing `manifest.json`. Verify the extension is enabled, then open Chess.com and use the floating icon to open the dashboard.
 
 [↑ Back to contents](#-contents)
 
@@ -200,7 +155,7 @@ PGN review and evaluation run locally. Online opening lookups can send the posit
 The engine works without a network connection on an already loaded board. Loading Chess.com and looking up openings online require a connection.
 
 **Which browsers are supported?**
-Knight targets Chromium browsers with Manifest V3 and offscreen document support.
+Chess Study Companion targets Chromium browsers with Manifest V3 and offscreen document support.
 
 **How should I use it?**
 For analysis, study, opening prep and reviewing your own games. Please respect the Terms of Service of any platform where you play.
